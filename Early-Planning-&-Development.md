@@ -1,0 +1,1 @@
+So this is a space to keep track of some of the decisions that were made during the early stages.
